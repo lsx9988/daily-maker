@@ -159,7 +159,17 @@
       "route": "模板生成",
       "tool_type": "color-palette",
       "source_count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "issue": 17,
+      "title": "大小写与空格批量转换",
+      "category": "文本处理工具",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "text-tools",
+      "source_count": 0
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }

@@ -169,7 +169,17 @@
       "route": "模板生成",
       "tool_type": "text-tools",
       "source_count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "issue": 18,
+      "title": "简易计数统计器",
+      "category": "换算与计算",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "counter",
+      "source_count": 0
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }

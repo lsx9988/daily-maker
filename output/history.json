@@ -189,7 +189,17 @@
       "route": "模板生成",
       "tool_type": "timer",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "issue": 20,
+      "title": "今日待办随机排序器",
+      "category": "决策与随机",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "decision",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

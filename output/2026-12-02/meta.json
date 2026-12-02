@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "issue": 20,
+    "date": "2026-12-02",
+    "gen_time": "2026-12-02 21:38:36 北京时间",
+    "seed": 20261202,
+    "category": "决策与随机",
+    "level": "入门",
+    "tool_type": "decision",
+    "route": "模板生成",
+    "model": "",
+    "source_count": 0,
+    "tags": [
+      "随机",
+      "排序"
+    ]
+  },
+  "sources": []
+}

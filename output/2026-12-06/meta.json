@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "issue": 23,
+    "date": "2026-12-06",
+    "gen_time": "2026-12-06 06:37:54 北京时间",
+    "seed": 20261206,
+    "category": "文本处理工具",
+    "level": "入门",
+    "tool_type": "text-tools",
+    "route": "模板生成",
+    "model": "",
+    "source_count": 0,
+    "tags": [
+      "文本",
+      "统计"
+    ]
+  },
+  "sources": []
+}

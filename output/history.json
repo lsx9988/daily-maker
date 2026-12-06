@@ -229,7 +229,17 @@
       "route": "模板生成",
       "tool_type": "text-tools",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "issue": 24,
+      "title": "多行文本去重与整理工具",
+      "category": "文本处理工具",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "text-tools",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }

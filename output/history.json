@@ -239,7 +239,17 @@
       "route": "模板生成",
       "tool_type": "text-tools",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "issue": 25,
+      "title": "今日开源桌面实用软件",
+      "category": "开源工具推荐",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "software-pick",
+      "source_count": 2
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }

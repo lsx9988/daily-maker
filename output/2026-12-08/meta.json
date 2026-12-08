@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "issue": 25,
+    "date": "2026-12-08",
+    "gen_time": "2026-12-08 12:51:04 北京时间",
+    "seed": 20261208,
+    "category": "开源工具推荐",
+    "level": "入门",
+    "tool_type": "software-pick",
+    "route": "模板生成",
+    "model": "",
+    "source_count": 2,
+    "tags": [
+      "开源",
+      "桌面"
+    ]
+  },
+  "sources": [
+    {
+      "title": "zszszszsz/.config",
+      "url": "https://github.com/zszszszsz/.config",
+      "snippet": "# # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONFIG=y # CONFIG_TARGET_sunxi is not set # CONFIG_TARGET_apm821xx is not set # CONFIG_TARGET_",
+      "source": "GitHub",
+      "license": "MIT",
+      "stars": 374,
+      "lang": "Shell"
+    },
+    {
+      "title": "strangeinfinity/strangeinfinity.github.io",
+      "url": "https://github.com/strangeinfinity/strangeinfinity.github.io",
+      "snippet": "StrangeInfinity is the official digital portal and showcase hub for the StrangeInfinity open-source ecosystem. It serves as a central platform presenting a diverse portfolio of desktop software, produ",
+      "source": "GitHub",
+      "license": "MIT",
+      "stars": 0,
+      "lang": "HTML"
+    }
+  ]
+}

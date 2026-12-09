@@ -249,7 +249,17 @@
       "route": "模板生成",
       "tool_type": "software-pick",
       "source_count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "issue": 26,
+      "title": "随机抽签与决策器",
+      "category": "决策与随机",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "decision",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

@@ -279,7 +279,17 @@
       "route": "模板生成",
       "tool_type": "timer",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "issue": 29,
+      "title": "任务清点核对清单",
+      "category": "计时与专注",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "checklist",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }

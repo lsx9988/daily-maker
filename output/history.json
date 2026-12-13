@@ -289,7 +289,17 @@
       "route": "模板生成",
       "tool_type": "checklist",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "issue": 30,
+      "title": "拆机维修步骤核对表",
+      "category": "制作与维修对照",
+      "level": "进阶",
+      "route": "模板生成",
+      "tool_type": "checklist",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }

@@ -309,7 +309,17 @@
       "route": "模板生成",
       "tool_type": "checklist",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "issue": 32,
+      "title": "焊接前检查对照清单",
+      "category": "制作与维修对照",
+      "level": "进阶",
+      "route": "模板生成",
+      "tool_type": "checklist",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }

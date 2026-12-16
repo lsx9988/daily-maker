@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "issue": 34,
+    "date": "2026-12-17",
+    "gen_time": "2026-12-17 06:56:14 北京时间",
+    "seed": 20261217,
+    "category": "换算与计算",
+    "level": "入门",
+    "tool_type": "timestamp",
+    "route": "模板生成",
+    "model": "",
+    "source_count": 0,
+    "tags": [
+      "时间",
+      "转换"
+    ]
+  },
+  "sources": []
+}

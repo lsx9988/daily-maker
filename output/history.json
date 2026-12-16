@@ -319,7 +319,17 @@
       "route": "模板生成",
       "tool_type": "checklist",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "issue": 33,
+      "title": "圆形分形装饰图案",
+      "category": "生成视觉作品",
+      "level": "进阶",
+      "route": "模板生成",
+      "tool_type": "generative-art",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

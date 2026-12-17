@@ -339,7 +339,17 @@
       "route": "模板生成",
       "tool_type": "timestamp",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "issue": 35,
+      "title": "种子驱动的波纹线条画",
+      "category": "生成视觉作品",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "generative-art",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }

@@ -349,7 +349,17 @@
       "route": "模板生成",
       "tool_type": "generative-art",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "issue": 36,
+      "title": "桌面壁纸几何生成艺术",
+      "category": "颜色与设计",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "generative-art",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

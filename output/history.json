@@ -369,7 +369,17 @@
       "route": "模板生成",
       "tool_type": "gradient",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "issue": 38,
+      "title": "今日配色板：一键取色复制",
+      "category": "颜色与设计",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "color-palette",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }

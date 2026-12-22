@@ -389,7 +389,17 @@
       "route": "模板生成",
       "tool_type": "script-py",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "issue": 40,
+      "title": "今日开源效率工具精选",
+      "category": "开源工具推荐",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "software-pick",
+      "source_count": 6
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }

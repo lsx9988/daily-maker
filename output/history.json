@@ -399,7 +399,17 @@
       "route": "模板生成",
       "tool_type": "software-pick",
       "source_count": 6
+    },
+    {
+      "date": "2026-12-24",
+      "issue": 41,
+      "title": "大小写与空格批量转换",
+      "category": "文本处理工具",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "text-tools",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }

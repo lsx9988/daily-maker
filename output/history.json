@@ -409,7 +409,17 @@
       "route": "模板生成",
       "tool_type": "text-tools",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "issue": 42,
+      "title": "点阵星图生成器",
+      "category": "生成视觉作品",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "generative-art",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }

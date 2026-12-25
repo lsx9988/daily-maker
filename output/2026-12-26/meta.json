@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "issue": 43,
+    "date": "2026-12-26",
+    "gen_time": "2026-12-26 05:09:48 北京时间",
+    "seed": 20261226,
+    "category": "换算与计算",
+    "level": "入门",
+    "tool_type": "counter",
+    "route": "模板生成",
+    "model": "",
+    "source_count": 0,
+    "tags": [
+      "计数",
+      "统计"
+    ]
+  },
+  "sources": []
+}

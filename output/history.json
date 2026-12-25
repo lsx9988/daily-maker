@@ -419,7 +419,17 @@
       "route": "模板生成",
       "tool_type": "generative-art",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "issue": 43,
+      "title": "简易计数统计器",
+      "category": "换算与计算",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "counter",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }

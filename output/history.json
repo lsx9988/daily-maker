@@ -449,7 +449,17 @@
       "route": "模板生成",
       "tool_type": "text-tools",
       "source_count": 0
+    },
+    {
+      "date": "2026-12-29",
+      "issue": 46,
+      "title": "专注分段计时表",
+      "category": "计时与专注",
+      "level": "入门",
+      "route": "模板生成",
+      "tool_type": "timer",
+      "source_count": 0
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
